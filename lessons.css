@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(to right, #0f1b3d, #09142b);
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: linear-gradient(135deg, #05003f, #002fd8);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #0008ff;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.nav-links a:hover {
+    text-decoration: underline;
+    color:#0008ff;
+    box-shadow: 
+     0 0 20px #002fd8
+    ;
+    font-size: large;
+    border-radius: 100vh;
+}
+
+.nav-buttons a {
+    background: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #0a0169;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-buttons a:hover {
+    background: #002fd8;
+    color: white;
+}
+
+
+/*------- */
+
+
+
+
+.container {
+    width: 60%;
+    margin: auto;
+}
+
+.page-title {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.lesson-card {
+    background: #1f2a44;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.lesson-card h2 {
+    color: white;
+}
+
+.lesson-card p {
+    color: #cfd8ff;
+    margin-bottom: 15px;
+}
+
+.lesson-btn {
+    display: inline-block;
+    padding: 8px 18px;
+    background: white;
+    color: #1f2a44;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.lesson-btn:hover {
+    background: #4c6ef5;
+    color: white;
+}
